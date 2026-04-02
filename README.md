@@ -1,5 +1,5 @@
-# Late-Night Nosh - Full Stack MERN Website
-A charity meal-donation platform allowing donors to give surplus food and beneficiaries to reserve items using 'tokens'. Includes authentication, token transaction, interactive elements and an AI-powered support chatbot.
+# E.VARTHA TECH SOLUTIONS - Full Stack MERN Website
+A charity meal-donation platform allowing clients to book services with me for IT support assistance. Includes authentication, token transaction, interactive elements and an AI-powered support chatbot.
 
 # Tech Stack:
 - React + Tailwind + Framer Motion
@@ -11,8 +11,7 @@ A charity meal-donation platform allowing donors to give surplus food and benefi
 # Features:
 - Secure register/login
 - Role-based dashboards
-- Token wallet
-- Product browsing & creation
+- Service browsing
 - AI Chatbot
 - Motion UI Transitions
 
